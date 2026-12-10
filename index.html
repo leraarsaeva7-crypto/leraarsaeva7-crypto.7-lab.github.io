@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TravelWay — путешествия, туры и отдых по всему миру.">
+    <title>TravelWay — путешествуй с удовольствием</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header" id="home">
+        <div class="container header__inner">
+            <a href="#home" class="logo">Travel<span>Way</span></a>
+            <nav class="nav" id="navigation">
+                <a href="#home">Главная</a>
+                <a href="#services">Услуги</a>
+                <a href="#projects">Направления</a>
+                <a href="#team">О нас</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <div class="header__actions">
+                <div class="view-switch">
+                    <button class="view-switch__button active" data-view="auto">Авто</button>
+                    <button class="view-switch__button" data-view="desktop">ПК</button>
+                    <button class="view-switch__button" data-view="mobile">Телефон</button>
+                </div>
+                <a href="#contacts" class="button button--small">Связаться</a>
+            </div>
+            <button class="menu-button" id="menuButton" aria-label="Открыть меню">
+                ☰
+            </button>
+        </div>
+    </header>
+    <main>
+        <!-- Главный экран -->
+        <section class="hero">
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <p class="eyebrow">ОТКРОЙ МИР ВМЕСТЕ С НАМИ</p>
+                    <h1>Путешествия, которые <span>вдохновляют</span></h1>
+                    <p class="hero__description">
+                        Откройте для себя удивительные места, новые культуры
+                        и незабываемые впечатления. Мы поможем организовать
+                        путешествие вашей мечты.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#projects" class="button">Выбрать путешествие</a>
+                        <a href="#services" class="button button--outline">Наши услуги</a>
+                    </div>
+                    <div class="hero__note">
+                        <strong>100+</strong>
+                        <span>направлений для путешествий</span>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <img src="images/hero-travel.jpeg" alt="Красивый пейзаж для путешествия">
+                    <div class="hero__label">
+                        <span>✈</span>
+                        <div>
+                            <strong>Мир ждёт тебя</strong>
+                            <small>Начни своё приключение</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Услуги -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">ЧТО МЫ ПРЕДЛАГАЕМ</p>
+                    <h2>Наши услуги</h2>
+                    <p>Всё необходимое для комфортного и яркого отдыха.</p>
+                </div>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <img src="images/service-tours.jpeg" alt="Экскурсионные туры">
+                        <div class="service-card__content">
+                            <h3>Экскурсионные туры</h3>
+                            <p>Интересные маршруты, опытные гиды и знакомство с культурой разных стран.</p>
+                            <a href="#contacts">Подробнее →</a>
+                        </div>
+                    </article>
+                    <article class="service-card">
+                        <img src="images/service-hotels.jpeg" alt="Комфортные отели">
+                        <div class="service-card__content">
+                            <h3>Бронирование отелей</h3>
+                            <p>Подберём уютное жильё для отдыха, семейной поездки или приключения.</p>
+                            <a href="#contacts">Подробнее →</a>
+                        </div>
+                    </article>
+                    <article class="service-card">
+                        <img src="images/service-flights.jpeg" alt="Авиаперелёты">
+                        <div class="service-card__content">
+                            <h3>Авиабилеты</h3>
+                            <p>Поможем подобрать удобные перелёты и спланировать маршрут.</p>
+                            <a href="#contacts">Подробнее →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- Популярные направления -->
+        <section class="section section--light" id="projects">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">ВДОХНОВЛЯЮЩИЕ МЕСТА</p>
+                    <h2>Популярные направления</h2>
+                    <p>Выберите страну, в которой хотите побывать.</p>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <img src="images/project-italy.jpeg" alt="Пейзаж Италии">
+                        <div class="project-card__info">
+                            <span>Европа</span>
+                            <h3>Италия</h3>
+                            <p>Архитектура, море и атмосфера романтики.</p>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <img src="images/project-turkey.jpeg" alt="Воздушные шары в Турции">
+                        <div class="project-card__info">
+                            <span>Азия</span>
+                            <h3>Турция</h3>
+                            <p>Морской отдых, история и удивительные пейзажи.</p>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <img src="images/project-japan.jpeg" alt="Улица в Японии">
+                        <div class="project-card__info">
+                            <span>Азия</span>
+                            <h3>Япония</h3>
+                            <p>Древние традиции и современные города.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- Технологии -->
+        <section class="section" id="technology">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">НАШ ПОДХОД</p>
+                    <h2>Технологии и удобство</h2>
+                    <p>Используем современные решения, чтобы планирование поездки было простым.</p>
+                </div>
+                <div class="technology-grid">
+                    <div class="technology-item">
+                        <span class="technology-icon">🌍</span>
+                        <h3>Удобный поиск</h3>
+                        <p>Помогаем быстро находить интересные направления.</p>
+                    </div>
+                    <div class="technology-item">
+                        <span class="technology-icon">📱</span>
+                        <h3>Онлайн-сервис</h3>
+                        <p>Важная информация о поездке всегда под рукой.</p>
+                    </div>
+                    <div class="technology-item">
+                        <span class="technology-icon">🧭</span>
+                        <h3>Продуманные маршруты</h3>
+                        <p>Подбираем путешествия с учётом ваших пожеланий.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Команда -->
+        <section class="section section--light" id="team">
+            <div class="container team__inner">
+                <div class="team__image">
+                    <img src="images/team.jpeg" alt="Команда туристической компании TravelWay">
+                </div>
+                <div class="team__content">
+                    <p class="eyebrow">МЫ ЛЮБИМ ПУТЕШЕСТВИЯ</p>
+                    <h2>Команда, которая создаёт впечатления</h2>
+                    <p>
+                        TravelWay — команда специалистов, которые помогают
+                        людям открывать мир. Мы внимательно относимся к
+                        пожеланиям каждого клиента и стремимся сделать
+                        каждую поездку особенной.
+                    </p>
+                    <a href="#contacts" class="button">Связаться с нами</a>
+                </div>
+            </div>
+        </section>
+        <!-- Контакты -->
+        <section class="section contacts" id="contacts">
+            <div class="container contacts__inner">
+                <div class="contacts__text">
+                    <p class="eyebrow">МЫ НА СВЯЗИ</p>
+                    <h2>Готовы к новому путешествию?</h2>
+                    <p>Напишите нам, и мы поможем подобрать маршрут для вашего следующего приключения.</p>
+                </div>
+                <div class="contacts__details">
+                    <a href="mailto:travelway@example.com">✉ travelway@example.com</a>
+                    <a href="tel:+79990000000">☎ +7 (999) 000-00-00</a>
+                    <p>📍 Работаем онлайн по всему миру</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <a href="#home" class="logo logo--footer">Travel<span>Way</span></a>
+            <p>© 2026 TravelWay. Все права защищены.</p>
+            <a href="#home">Наверх ↑</a>
+        </div>
+    </footer>
+    <script src="js/app.js"></script>
+</body>
+</html>
