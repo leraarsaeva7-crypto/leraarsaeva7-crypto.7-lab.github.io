@@ -32,5 +32,6 @@ TravelWay — адаптивный сайт туристической комп�
 - css/style.css — стили сайта;
 - js/app.js — переключение режимов отображения;
 - images/ — изображения сайта.
-### Ссылка на сайт
-https://leraarsaeva7-crypto.github.io/leraarsaeva7-crypto.7-lab.github.io/
+### Ссылки
+**Репозиторий:** https://github.com/leraarsaeva7-crypto/leraarsaeva7-crypto.7-lab.github.io
+**Сайт:** https://leraarsaeva7-crypto.github.io/leraarsaeva7-crypto.7-lab.github.io/
